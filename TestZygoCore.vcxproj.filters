@@ -10,6 +10,12 @@
     <Filter Include="src\test\containers">
       <UniqueIdentifier>{b5142102-3013-43b0-a891-65086cfa74a7}</UniqueIdentifier>
     </Filter>
+    <Filter Include="src\test\matrix">
+      <UniqueIdentifier>{26e4e5be-9143-4235-9098-57a62b726ab5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\test\physics">
+      <UniqueIdentifier>{d353ef5a-c50f-41a9-9d99-d5f36b39cbaa}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="src\main.cpp">
@@ -18,10 +24,40 @@
     <ClCompile Include="src\test\containers\circular_buffer.cpp">
       <Filter>src\test\containers</Filter>
     </ClCompile>
+    <ClCompile Include="src\test\matrix\test_mat3.cpp">
+      <Filter>src\test\matrix</Filter>
+    </ClCompile>
+    <ClCompile Include="src\test\physics\test_shape_inertia.cpp">
+      <Filter>src\test\physics</Filter>
+    </ClCompile>
+    <ClCompile Include="src\test\common_test_helpers.cpp">
+      <Filter>src\test</Filter>
+    </ClCompile>
+    <ClCompile Include="src\test\physics\test_momentum.cpp">
+      <Filter>src\test\physics</Filter>
+    </ClCompile>
+    <ClCompile Include="src\test\physics\test_terrain.cpp">
+      <Filter>src\test\physics</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="src\test\containers\circular_buffer.h">
       <Filter>src\test\containers</Filter>
+    </ClInclude>
+    <ClInclude Include="src\test\matrix\test_mat3.h">
+      <Filter>src\test\matrix</Filter>
+    </ClInclude>
+    <ClInclude Include="src\test\physics\test_shape_inertia.h">
+      <Filter>src\test\physics</Filter>
+    </ClInclude>
+    <ClInclude Include="src\test\common_test_helpers.h">
+      <Filter>src\test</Filter>
+    </ClInclude>
+    <ClInclude Include="src\test\physics\test_momentum.h">
+      <Filter>src\test\physics</Filter>
+    </ClInclude>
+    <ClInclude Include="src\test\physics\test_terrain.h">
+      <Filter>src\test\physics</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>

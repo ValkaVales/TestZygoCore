@@ -123,6 +123,7 @@
       <PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
       <AdditionalIncludeDirectories>src;D:\VS\ZygoCore\src</AdditionalIncludeDirectories>
+      <LanguageStandard>stdcpp20</LanguageStandard>
     </ClCompile>
     <Link>
       <SubSystem>Console</SubSystem>
@@ -135,10 +136,20 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="src\main.cpp" />
+    <ClCompile Include="src\test\common_test_helpers.cpp" />
     <ClCompile Include="src\test\containers\circular_buffer.cpp" />
+    <ClCompile Include="src\test\matrix\test_mat3.cpp" />
+    <ClCompile Include="src\test\physics\test_momentum.cpp" />
+    <ClCompile Include="src\test\physics\test_shape_inertia.cpp" />
+    <ClCompile Include="src\test\physics\test_terrain.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="src\test\common_test_helpers.h" />
     <ClInclude Include="src\test\containers\circular_buffer.h" />
+    <ClInclude Include="src\test\matrix\test_mat3.h" />
+    <ClInclude Include="src\test\physics\test_momentum.h" />
+    <ClInclude Include="src\test\physics\test_shape_inertia.h" />
+    <ClInclude Include="src\test\physics\test_terrain.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
