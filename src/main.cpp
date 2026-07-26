@@ -3,7 +3,18 @@
 #include "test/physics/test_shape_inertia.h"
 #include "test/physics/test_momentum.h"
 #include "test/physics/test_terrain.h"
+#include "test/control/test_pid.h"
 
+void testPhysicsAll()
+{
+  testShapeInertia();
+  testConservation();
+
+  testRestingOnGround();
+  testSpeculativeContacts();
+  testSpinFriction();
+  testSleep();
+}
 
 int main()
 {
@@ -12,14 +23,9 @@ int main()
   //testMat3VsMatrix_correctness();
   //testMat3VsMatrix_speed();
 
-  testShapeInertia();
-  testConservation();
+  //testPhysicsAll();
 
-  testRestingOnGround();
-  testSpeculativeContacts();
-  testSpinFriction();
-  testSleep();
-
+  testPidAll();
 
   return 0;
 }

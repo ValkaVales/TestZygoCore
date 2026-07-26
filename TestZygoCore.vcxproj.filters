@@ -16,6 +16,9 @@
     <Filter Include="src\test\physics">
       <UniqueIdentifier>{d353ef5a-c50f-41a9-9d99-d5f36b39cbaa}</UniqueIdentifier>
     </Filter>
+    <Filter Include="src\test\control">
+      <UniqueIdentifier>{1b8b9176-3aa9-4227-8ae2-bf5d97c616a4}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="src\main.cpp">
@@ -39,6 +42,9 @@
     <ClCompile Include="src\test\physics\test_terrain.cpp">
       <Filter>src\test\physics</Filter>
     </ClCompile>
+    <ClCompile Include="src\test\control\test_pid.cpp">
+      <Filter>src\test\control</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="src\test\containers\circular_buffer.h">
@@ -58,6 +64,9 @@
     </ClInclude>
     <ClInclude Include="src\test\physics\test_terrain.h">
       <Filter>src\test\physics</Filter>
+    </ClInclude>
+    <ClInclude Include="src\test\control\test_pid.h">
+      <Filter>src\test\control</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>

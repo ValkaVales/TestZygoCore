@@ -138,6 +138,7 @@
     <ClCompile Include="src\main.cpp" />
     <ClCompile Include="src\test\common_test_helpers.cpp" />
     <ClCompile Include="src\test\containers\circular_buffer.cpp" />
+    <ClCompile Include="src\test\control\test_pid.cpp" />
     <ClCompile Include="src\test\matrix\test_mat3.cpp" />
     <ClCompile Include="src\test\physics\test_momentum.cpp" />
     <ClCompile Include="src\test\physics\test_shape_inertia.cpp" />
@@ -146,6 +147,7 @@
   <ItemGroup>
     <ClInclude Include="src\test\common_test_helpers.h" />
     <ClInclude Include="src\test\containers\circular_buffer.h" />
+    <ClInclude Include="src\test\control\test_pid.h" />
     <ClInclude Include="src\test\matrix\test_mat3.h" />
     <ClInclude Include="src\test\physics\test_momentum.h" />
     <ClInclude Include="src\test\physics\test_shape_inertia.h" />
