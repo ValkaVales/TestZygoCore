@@ -19,6 +19,21 @@
     <Filter Include="src\test\control">
       <UniqueIdentifier>{1b8b9176-3aa9-4227-8ae2-bf5d97c616a4}</UniqueIdentifier>
     </Filter>
+    <Filter Include="src\test\physics\solver">
+      <UniqueIdentifier>{e46e7fc0-28fe-4980-9fe7-dcee2038453b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\test\physics\solver\robot_dog">
+      <UniqueIdentifier>{a62589d4-3898-4aa9-a1f3-c33d3d620e3a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\test\physics\solver\robot_dog\external">
+      <UniqueIdentifier>{54411195-aea3-4231-9b08-35f2a4634a99}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\test\physics\solver\robot_dog\external\platform">
+      <UniqueIdentifier>{c52e3d4c-b9a8-4941-984a-6cdea75aff53}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\test\physics\solver\robot_dog\external\rl">
+      <UniqueIdentifier>{1050e4d7-9f77-4844-8da2-8b88f0ae778e}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="src\main.cpp">
@@ -45,6 +60,66 @@
     <ClCompile Include="src\test\control\test_pid.cpp">
       <Filter>src\test\control</Filter>
     </ClCompile>
+    <ClCompile Include="src\test\physics\solver\aba.cpp">
+      <Filter>src\test\physics\solver</Filter>
+    </ClCompile>
+    <ClCompile Include="src\test\physics\solver\reduced_solver_selftest.cpp">
+      <Filter>src\test\physics\solver</Filter>
+    </ClCompile>
+    <ClCompile Include="src\test\physics\solver\spatial.cpp">
+      <Filter>src\test\physics\solver</Filter>
+    </ClCompile>
+    <ClCompile Include="..\PhysRigidBody\src\robots\gait_generator.cpp">
+      <Filter>src\test\physics\solver\robot_dog\external</Filter>
+    </ClCompile>
+    <ClCompile Include="..\PhysRigidBody\src\robots\gait_generator_slope.cpp">
+      <Filter>src\test\physics\solver\robot_dog\external</Filter>
+    </ClCompile>
+    <ClCompile Include="..\PhysRigidBody\src\robots\gait_generator_touchdown.cpp">
+      <Filter>src\test\physics\solver\robot_dog\external</Filter>
+    </ClCompile>
+    <ClCompile Include="..\PhysRigidBody\src\robots\leg_kinematics.cpp">
+      <Filter>src\test\physics\solver\robot_dog\external</Filter>
+    </ClCompile>
+    <ClCompile Include="..\PhysRigidBody\src\robots\robot_dog.cpp">
+      <Filter>src\test\physics\solver\robot_dog\external</Filter>
+    </ClCompile>
+    <ClCompile Include="..\PhysRigidBody\src\robots\robot_dog_config.cpp">
+      <Filter>src\test\physics\solver\robot_dog\external</Filter>
+    </ClCompile>
+    <ClCompile Include="..\PhysRigidBody\src\robots\robot_dog_leg.cpp">
+      <Filter>src\test\physics\solver\robot_dog\external</Filter>
+    </ClCompile>
+    <ClCompile Include="..\PhysRigidBody\src\robots\robot_dog_leg_goalpoints.cpp">
+      <Filter>src\test\physics\solver\robot_dog\external</Filter>
+    </ClCompile>
+    <ClCompile Include="..\PhysRigidBody\src\robots\simple_jump.cpp">
+      <Filter>src\test\physics\solver\robot_dog\external</Filter>
+    </ClCompile>
+    <ClCompile Include="..\PhysRigidBody\src\robots\terrain_estimator.cpp">
+      <Filter>src\test\physics\solver\robot_dog\external</Filter>
+    </ClCompile>
+    <ClCompile Include="..\PhysRigidBody\src\robots\rl\robot_dog_env.cpp">
+      <Filter>src\test\physics\solver\robot_dog\external\rl</Filter>
+    </ClCompile>
+    <ClCompile Include="..\PhysRigidBody\src\robots\platform\dog_platform_pc.cpp">
+      <Filter>src\test\physics\solver\robot_dog\external\platform</Filter>
+    </ClCompile>
+    <ClCompile Include="..\PhysRigidBody\src\robots\platform\leg_actuators_sim.cpp">
+      <Filter>src\test\physics\solver\robot_dog\external\platform</Filter>
+    </ClCompile>
+    <ClCompile Include="..\PhysRigidBody\src\robots\platform\motor_joint_controller.cpp">
+      <Filter>src\test\physics\solver\robot_dog\external\platform</Filter>
+    </ClCompile>
+    <ClCompile Include="..\PhysRigidBody\src\robots\platform\robot_dog_leg_ex.cpp">
+      <Filter>src\test\physics\solver\robot_dog\external\platform</Filter>
+    </ClCompile>
+    <ClCompile Include="..\PhysRigidBody\src\robots\platform\robot_dog_sim.cpp">
+      <Filter>src\test\physics\solver\robot_dog\external\platform</Filter>
+    </ClCompile>
+    <ClCompile Include="src\test\physics\solver\robot_dog\walk_benchmark.cpp">
+      <Filter>src\test\physics\solver\robot_dog</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="src\test\containers\circular_buffer.h">
@@ -67,6 +142,57 @@
     </ClInclude>
     <ClInclude Include="src\test\control\test_pid.h">
       <Filter>src\test\control</Filter>
+    </ClInclude>
+    <ClInclude Include="src\test\physics\solver\aba.h">
+      <Filter>src\test\physics\solver</Filter>
+    </ClInclude>
+    <ClInclude Include="src\test\physics\solver\reduced_solver_selftest.h">
+      <Filter>src\test\physics\solver</Filter>
+    </ClInclude>
+    <ClInclude Include="src\test\physics\solver\spatial.h">
+      <Filter>src\test\physics\solver</Filter>
+    </ClInclude>
+    <ClInclude Include="..\PhysRigidBody\src\robots\dog_platform.h">
+      <Filter>src\test\physics\solver\robot_dog\external</Filter>
+    </ClInclude>
+    <ClInclude Include="..\PhysRigidBody\src\robots\gait_generator.h">
+      <Filter>src\test\physics\solver\robot_dog\external</Filter>
+    </ClInclude>
+    <ClInclude Include="..\PhysRigidBody\src\robots\leg_kinematics.h">
+      <Filter>src\test\physics\solver\robot_dog\external</Filter>
+    </ClInclude>
+    <ClInclude Include="..\PhysRigidBody\src\robots\leg_transmission.h">
+      <Filter>src\test\physics\solver\robot_dog\external</Filter>
+    </ClInclude>
+    <ClInclude Include="..\PhysRigidBody\src\robots\robot_dog.h">
+      <Filter>src\test\physics\solver\robot_dog\external</Filter>
+    </ClInclude>
+    <ClInclude Include="..\PhysRigidBody\src\robots\robot_dog_config.h">
+      <Filter>src\test\physics\solver\robot_dog\external</Filter>
+    </ClInclude>
+    <ClInclude Include="..\PhysRigidBody\src\robots\robot_dog_leg.h">
+      <Filter>src\test\physics\solver\robot_dog\external</Filter>
+    </ClInclude>
+    <ClInclude Include="..\PhysRigidBody\src\robots\simple_jump.h">
+      <Filter>src\test\physics\solver\robot_dog\external</Filter>
+    </ClInclude>
+    <ClInclude Include="..\PhysRigidBody\src\robots\terrain_estimator.h">
+      <Filter>src\test\physics\solver\robot_dog\external</Filter>
+    </ClInclude>
+    <ClInclude Include="..\PhysRigidBody\src\robots\rl\robot_dog_env.h">
+      <Filter>src\test\physics\solver\robot_dog\external\rl</Filter>
+    </ClInclude>
+    <ClInclude Include="..\PhysRigidBody\src\robots\platform\leg_actuators_sim.h">
+      <Filter>src\test\physics\solver\robot_dog\external\platform</Filter>
+    </ClInclude>
+    <ClInclude Include="..\PhysRigidBody\src\robots\platform\motor_joint_controller.h">
+      <Filter>src\test\physics\solver\robot_dog\external\platform</Filter>
+    </ClInclude>
+    <ClInclude Include="..\PhysRigidBody\src\robots\platform\robot_dog_sim.h">
+      <Filter>src\test\physics\solver\robot_dog\external\platform</Filter>
+    </ClInclude>
+    <ClInclude Include="src\test\physics\solver\robot_dog\walk_benchmark.h">
+      <Filter>src\test\physics\solver\robot_dog</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>
