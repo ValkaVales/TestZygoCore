@@ -2,3 +2,6 @@
 x64
 Debug
 Release
+lib/
+lib_release/
+*.vcxproj.user
